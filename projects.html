@@ -18,6 +18,9 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-gradient"></div>
+
   <header class="site-header">
     <nav class="navbar">
       <a href="index.html" class="logo">OWEN CHIENG</a>
@@ -29,7 +32,12 @@
         <li><a href="#cad-gallery">Gallery</a></li>
       </ul>
 
-      <a class="nav-button" href="resume.pdf" target="_blank">Resume</a>
+      <div class="nav-actions">
+        <a class="nav-button" href="resume.pdf" target="_blank">Resume</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon">☀</span>
+        </button>
+      </div>
     </nav>
   </header>
 
@@ -39,8 +47,9 @@
         <p class="eyebrow">Projects & Portfolio</p>
         <h1>Engineering work shaped by analysis, systems thinking, and execution</h1>
         <p class="hero-description">
-          This page brings together selected projects and experience areas across semiconductor
-          manufacturing, research, technical problem-solving, logistics, and engineering design.
+          Selected work and experience across semiconductor manufacturing, research, logistics,
+          operations, and design. This page highlights how I approach engineering problems with
+          both technical depth and broader systems awareness.
         </p>
 
         <div class="filter-buttons">
@@ -57,73 +66,73 @@
       </div>
     </section>
 
-    <section id="featured-projects" class="section section-light">
-      <div class="section-heading reveal">
+    <section id="featured-projects" class="section section-panel reveal">
+      <div class="section-heading">
         <p class="eyebrow">Featured Work</p>
         <h2>Selected highlights</h2>
       </div>
 
       <div class="project-grid">
-        <article class="project-card reveal" data-category="manufacturing">
-          <img src="images/micron.jpg" alt="Micron process engineering work" />
+        <article class="project-card" data-category="manufacturing">
+          <img src="images/micron.png" alt="Micron process engineering work" />
           <div class="project-card-content">
             <p class="project-tag">Manufacturing</p>
             <h3>Micron Technology</h3>
             <p>
-              Process and equipment engineering internship focused on dry etch yield improvement,
+              Process and equipment engineering work focused on dry etch yield improvement,
               process optimisation, and semiconductor manufacturing performance.
             </p>
             <a href="#micron-case" class="text-link">Read More</a>
           </div>
         </article>
 
-        <article class="project-card reveal" data-category="research">
-          <img src="images/temasek-labs.jpg" alt="Temasek Laboratories combustion research" />
+        <article class="project-card" data-category="manufacturing">
+          <img src="images/innovalues.png" alt="Corporate and manufacturing systems exposure" />
           <div class="project-card-content">
-            <p class="project-tag">Research</p>
-            <h3>Temasek Laboratories @ NUS</h3>
+            <p class="project-tag">Manufacturing / Business</p>
+            <h3>Innovalues Holdings</h3>
             <p>
-              Research support in pressure gain combustion, combining data analysis, literature
-              review, and engineering documentation.
+              Cross-functional immersion across production, engineering, quality, finance, HR,
+              procurement, and business operations in a manufacturing group.
             </p>
-            <a href="#temasek-case" class="text-link">Read More</a>
+            <a href="#innovalues-case" class="text-link">Read More</a>
           </div>
         </article>
 
-        <article class="project-card reveal" data-category="operations">
-          <img src="images/saf.jpg" alt="Operations and logistics leadership in SAF" />
+        <article class="project-card" data-category="operations">
+          <img src="images/saf.png" alt="Operations and logistics leadership in SAF" />
           <div class="project-card-content">
             <p class="project-tag">Operations</p>
             <h3>SAF Manpower & Logistics Leadership</h3>
             <p>
-              Worked across manpower planning, HR service quality, logistics, and operational
+              Work across manpower planning, HR service quality, logistics, and operational
               process improvement in a high-responsibility setting.
             </p>
             <a href="#saf-case" class="text-link">Read More</a>
           </div>
         </article>
 
-        <article class="project-card reveal" data-category="manufacturing">
-          <img src="images/innovalues.jpg" alt="Corporate and manufacturing systems exposure" />
+        <article class="project-card" data-category="research">
+          <img src="images/temasek-labs.png" alt="Temasek Laboratories combustion research" />
           <div class="project-card-content">
-            <p class="project-tag">Manufacturing / Business</p>
-            <h3>Innovalues Holdings</h3>
+            <p class="project-tag">Research</p>
+            <h3>Temasek Laboratories @ NUS</h3>
             <p>
-              Cross-functional immersion across production, engineering, quality, finance, HR, and
-              business operations in a manufacturing group.
+              Research support in pressure gain combustion, combining data interpretation,
+              literature review, and engineering documentation.
             </p>
-            <a href="#innovalues-case" class="text-link">Read More</a>
+            <a href="#temasek-case" class="text-link">Read More</a>
           </div>
         </article>
 
-        <article class="project-card reveal" data-category="cad">
+        <article class="project-card" data-category="cad">
           <img src="images/cad-project.jpg" alt="Mechanical CAD and design showcase" />
           <div class="project-card-content">
             <p class="project-tag">CAD / Design</p>
             <h3>Mechanical Design Showcase</h3>
             <p>
-              A dedicated space for CAD models, technical visuals, rendered assemblies, and future
-              interactive 3D model embeds.
+              A dedicated space for CAD models, technical visuals, rendered assemblies, and
+              future interactive 3D model embeds.
             </p>
             <a href="#cad-gallery" class="text-link">View Gallery</a>
           </div>
@@ -131,55 +140,104 @@
       </div>
     </section>
 
-    <section id="case-studies" class="section">
-      <div class="section-heading reveal">
+    <section id="case-studies" class="section reveal">
+      <div class="section-heading">
         <p class="eyebrow">Case Studies</p>
         <h2>Detailed project write-ups</h2>
       </div>
 
-      <article id="micron-case" class="case-study reveal">
+      <article id="micron-case" class="case-study">
         <div class="case-study-image">
-          <img src="images/micron-detail.jpg" alt="Micron case study visual" />
+          <img src="images/micron.png" alt="Micron case study visual" />
         </div>
         <div class="case-study-text">
           <p class="project-tag">Manufacturing</p>
           <h3>Micron Technology — Process & Equipment Engineering</h3>
           <p>
-            During my internship at Micron Technology, I worked in a semiconductor manufacturing
-            environment where process stability, yield, and cost efficiency were tightly linked.
-            My work centred on process parameter optimisation and dry etch improvement.
+            At Micron Technology, I worked in a semiconductor manufacturing environment where process
+            control, yield, and cost efficiency were tightly linked. My work centred on process
+            parameter optimisation and dry etch improvement.
           </p>
           <p>
-            One of the key areas I contributed to involved improving a chronic step in the dry etch
-            department. Through technical analysis, corrective planning, and integration efforts, the
-            process performance improved significantly. I also supported reporting and documentation
-            efforts that contributed to cost-aware engineering decisions.
+            I contributed to efforts focused on improving chronic issues in the dry etch department
+            through technical analysis, reporting, corrective planning, and stronger documentation.
+            This experience deepened my interest in process discipline and measurable operational improvement.
           </p>
           <ul>
-            <li>Process optimisation for operational cost reduction</li>
-            <li>Dry etch yield improvement and corrective action work</li>
+            <li>Process optimisation for cost-conscious performance improvement</li>
+            <li>Dry etch yield improvement and corrective action support</li>
             <li>XSEM analysis and engineering reporting</li>
-            <li>Knowledge continuity through documentation</li>
+            <li>Documentation for continuity and implementation</li>
           </ul>
         </div>
       </article>
 
-      <article id="temasek-case" class="case-study reverse reveal">
+      <article id="innovalues-case" class="case-study reverse">
         <div class="case-study-image">
-          <img src="images/temasek-detail.jpg" alt="Temasek Laboratories case study visual" />
+          <img src="images/innovalues.png" alt="Innovalues manufacturing and business case study visual" />
+        </div>
+        <div class="case-study-text">
+          <p class="project-tag">Manufacturing / Business</p>
+          <h3>Innovalues Holdings — Corporate Management & Manufacturing Exposure</h3>
+          <p>
+            At Innovalues Holdings, I gained direct exposure to how engineering and business
+            functions interact inside a manufacturing group. I rotated across multiple departments
+            and saw how decisions moved across production, QA, finance, procurement, HR, and strategy.
+          </p>
+          <p>
+            This broadened my understanding of how technical work fits into larger organisational
+            and operational systems, especially in an Industry 4.0 and vertically integrated environment.
+          </p>
+          <ul>
+            <li>Cross-functional manufacturing exposure</li>
+            <li>Industry 4.0 and vertical integration context</li>
+            <li>Business systems and stakeholder awareness</li>
+            <li>Quality systems and certification process flow</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="saf-case" class="case-study">
+        <div class="case-study-image">
+          <img src="images/saf.png" alt="SAF manpower and logistics case study visual" />
+        </div>
+        <div class="case-study-text">
+          <p class="project-tag">Operations</p>
+          <h3>Singapore Armed Forces — Manpower, HR, and Logistics Operations</h3>
+          <p>
+            In the SAF, I took on responsibilities that extended beyond technical execution into
+            manpower planning, HR-related processes, logistics, and operational coordination.
+            This environment demanded accountability, structure, and clarity under pressure.
+          </p>
+          <p>
+            I worked on improving administrative processes, supporting large-scale in-processing,
+            and helping leadership make better decisions through more organised systems and operational oversight.
+          </p>
+          <ul>
+            <li>HR service quality and manpower operations</li>
+            <li>Logistics and administrative process improvement</li>
+            <li>Leadership support and stakeholder coordination</li>
+            <li>Structured monitoring and execution discipline</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="temasek-case" class="case-study reverse">
+        <div class="case-study-image">
+          <img src="images/temasek-labs.png" alt="Temasek Laboratories case study visual" />
         </div>
         <div class="case-study-text">
           <p class="project-tag">Research</p>
           <h3>Temasek Laboratories @ NUS — Pressure Gain Combustion Research</h3>
           <p>
             At Temasek Laboratories, I supported research related to pressure gain combustion. This
-            role built my foundations in handling technical information, interpreting results, and
-            communicating engineering findings clearly.
+            role strengthened my foundations in handling technical information, interpreting results,
+            and communicating engineering findings clearly.
           </p>
           <p>
-            The experience strengthened my familiarity with engineering research workflows,
-            literature review, technical documentation, and software tools such as SolidWorks and
-            MATLAB. It also shaped how I approach structured problem-solving in technical settings.
+            The experience developed my familiarity with research workflows, literature review,
+            technical documentation, and software tools such as SolidWorks and MATLAB. It shaped the
+            structured way I approach engineering problem-solving today.
           </p>
           <ul>
             <li>Experimental result interpretation</li>
@@ -189,90 +247,37 @@
           </ul>
         </div>
       </article>
-
-      <article id="saf-case" class="case-study reveal">
-        <div class="case-study-image">
-          <img src="images/saf-detail.jpg" alt="SAF manpower and logistics case study visual" />
-        </div>
-        <div class="case-study-text">
-          <p class="project-tag">Operations</p>
-          <h3>Singapore Armed Forces — Manpower, HR, and Logistics Operations</h3>
-          <p>
-            In the SAF, I took on responsibilities that extended beyond technical execution into
-            manpower planning, HR-related processes, logistics, and operational coordination. This
-            environment demanded structure, accountability, and clarity under pressure.
-          </p>
-          <p>
-            I worked on improving administrative processes, supporting large-scale in-processing, and
-            helping leadership make better decisions through organised systems and operational
-            oversight. This experience gave me a stronger understanding of people operations and
-            execution discipline.
-          </p>
-          <ul>
-            <li>HR service quality and manpower operations</li>
-            <li>Logistics and administrative process improvement</li>
-            <li>Leadership support and stakeholder coordination</li>
-            <li>Scrum-style stand-ups and monitoring systems</li>
-          </ul>
-        </div>
-      </article>
-
-      <article id="innovalues-case" class="case-study reverse reveal">
-        <div class="case-study-image">
-          <img src="images/innovalues-detail.jpg" alt="Innovalues manufacturing and business case study visual" />
-        </div>
-        <div class="case-study-text">
-          <p class="project-tag">Manufacturing / Business</p>
-          <h3>Innovalues Holdings — Corporate Management & Manufacturing Exposure</h3>
-          <p>
-            At Innovalues Holdings, I had the opportunity to observe how engineering and business
-            functions intersect within a manufacturing group. I rotated across multiple departments
-            and gained insight into how decisions travel across engineering, production, QA, finance,
-            procurement, HR, and strategy.
-          </p>
-          <p>
-            This broadened my understanding of how technical work fits into larger organisational and
-            operational systems, especially in an Industry 4.0 and vertically integrated setting.
-          </p>
-          <ul>
-            <li>Cross-functional manufacturing exposure</li>
-            <li>Industry 4.0 and vertical integration context</li>
-            <li>Business operations and stakeholder awareness</li>
-            <li>Quality systems and certification process flow</li>
-          </ul>
-        </div>
-      </article>
     </section>
 
-    <section id="cad-gallery" class="section section-light">
-      <div class="section-heading reveal">
+    <section id="cad-gallery" class="section section-panel reveal">
+      <div class="section-heading">
         <p class="eyebrow">CAD Gallery</p>
         <h2>Design visuals and future 3D model showcase</h2>
       </div>
 
       <div class="gallery-grid">
-        <figure class="gallery-item reveal" data-category="cad">
+        <figure class="gallery-item" data-category="cad">
           <img src="images/cad-1.jpg" alt="CAD model render 1" />
           <figcaption>Assembly render</figcaption>
         </figure>
 
-        <figure class="gallery-item reveal" data-category="cad">
+        <figure class="gallery-item" data-category="cad">
           <img src="images/cad-2.jpg" alt="CAD model render 2" />
           <figcaption>Exploded view</figcaption>
         </figure>
 
-        <figure class="gallery-item reveal" data-category="cad">
+        <figure class="gallery-item" data-category="cad">
           <img src="images/cad-3.jpg" alt="CAD model render 3" />
           <figcaption>Component detail</figcaption>
         </figure>
 
-        <figure class="gallery-item reveal" data-category="cad">
+        <figure class="gallery-item" data-category="cad">
           <img src="images/cad-4.jpg" alt="CAD model render 4" />
           <figcaption>Prototype or technical visual</figcaption>
         </figure>
       </div>
 
-      <div class="model-placeholder reveal">
+      <div class="model-placeholder">
         <h3>Interactive 3D Model Space</h3>
         <p>
           This section can later host embedded 3D CAD viewers or exported model showcases for
@@ -281,8 +286,8 @@
       </div>
     </section>
 
-    <section class="section cta-section">
-      <div class="cta-card reveal">
+    <section class="section reveal">
+      <div class="cta-card">
         <h2>Interested in my engineering work?</h2>
         <p>
           You can view my resume, connect with me on LinkedIn, or return to the homepage for a full

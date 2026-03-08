@@ -18,21 +18,29 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-gradient"></div>
+
   <header class="site-header">
     <nav class="navbar">
       <a href="index.html" class="logo">OWEN CHIENG</a>
 
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#credentials">Credentials</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#credentials">Credentials</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#hobbies">Interests</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="projects.html">Projects</a></li>
       </ul>
 
-      <a class="nav-button" href="projects.html">View Work</a>
+      <div class="nav-actions">
+        <a class="nav-button" href="projects.html">View Work</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon">☀</span>
+        </button>
+      </div>
     </nav>
   </header>
 
@@ -40,11 +48,9 @@
     <section class="hero section">
       <div class="hero-text reveal">
         <p class="eyebrow">Mechanical Engineering Portfolio</p>
-        <h1>
-          Owen Chieng
-        </h1>
+        <h1>Owen Chieng</h1>
         <h2>
-          Mechanical Engineering Student, Scholar, and Cross-Disciplinary Problem Solver
+          Mechanical Engineering Scholar, and Cross-Disciplinary Problem Solver
         </h2>
         <p class="hero-description">
           I am a 3rd year mechanical engineering student from NTU’s Renaissance Engineering Programme,
@@ -71,77 +77,180 @@
       </div>
     </section>
 
-    <section id="about" class="section section-light">
-      <div class="section-heading reveal">
-        <p class="eyebrow">About Me</p>
-        <h2>Engineering with technical depth and operational perspective</h2>
+    <section id="about" class="section section-panel reveal">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>Engineering with technical depth, operational perspective, and leadership ambition</h2>
       </div>
 
       <div class="about-grid">
-        <div class="about-card reveal">
+        <div class="about-card">
           <p>
-            I enjoy solving real engineering problems through a combination of analytical thinking,
-            structured execution, and practical communication. My work so far has ranged from dry
-            etch process optimisation and combustion research to manpower planning, logistics, and
-            business operations.
+            My background has been shaped by both technical and people-facing environments. I have
+            worked in semiconductor manufacturing, research, business operations, human resources,
+            and logistics, which has taught me how engineering decisions connect with systems,
+            execution, and organisational outcomes.
           </p>
           <p>
-            What makes my background different is the breadth of exposure I have taken on. Alongside
-            engineering and manufacturing, I have worked across HR, logistics, leadership, and
-            stakeholder coordination. This has shaped me into someone who is comfortable dealing with
-            both technical systems and people systems.
+            I am especially interested in work that sits at the intersection of engineering,
+            optimisation, and leadership. I enjoy understanding how complex systems operate, where
+            performance breaks down, and how structured thinking can create practical improvements.
           </p>
         </div>
 
-        <div class="about-card reveal">
+        <div class="about-card">
           <h3>Current Focus</h3>
           <ul>
             <li>Mechanical engineering design and systems thinking</li>
-            <li>Manufacturing and process improvement</li>
-            <li>CAD, prototyping, and technical documentation</li>
-            <li>Cross-functional leadership and operations</li>
-            <li>Continuous learning across disciplines</li>
+            <li>Manufacturing and process optimisation</li>
+            <li>CAD, prototyping, and technical communication</li>
+            <li>Operations, logistics, and stakeholder coordination</li>
+            <li>Leadership development across technical environments</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="credentials" class="section">
-      <div class="section-heading reveal">
+    <section id="experience" class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Experience</p>
+        <h2>Journey across engineering, operations, and leadership</h2>
+        <p>
+          My experience has developed across semiconductor manufacturing, business exposure,
+          military operations, and research, shaping how I think about systems, people, and performance.
+        </p>
+      </div>
+
+      <div class="timeline-experience">
+        <article class="timeline-row">
+          <div class="timeline-left">
+            <div class="timeline-dot">M</div>
+            <div class="timeline-line"></div>
+          </div>
+
+          <div class="timeline-content-card">
+            <div class="timeline-copy">
+              <p class="project-tag">2024</p>
+              <h3>Micron Technology</h3>
+              <p class="role">Process & Equipment Engineering Intern</p>
+              <p>
+                Worked on dry etch process optimisation, yield improvement, and engineering analysis
+                in semiconductor manufacturing. This experience sharpened my interest in high-performance
+                systems, process discipline, and measurable operational improvement.
+              </p>
+            </div>
+            <div class="timeline-image">
+              <img src="images/micron.png" alt="Micron semiconductor manufacturing internship" />
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-row">
+          <div class="timeline-left">
+            <div class="timeline-dot">I</div>
+            <div class="timeline-line"></div>
+          </div>
+
+          <div class="timeline-content-card">
+            <div class="timeline-copy">
+              <p class="project-tag">2023 — 2024</p>
+              <h3>Innovalues Holdings</h3>
+              <p class="role">Corporate Management Intern</p>
+              <p>
+                Gained exposure across engineering, QA, QC, finance, procurement, strategy, HR, and
+                manufacturing operations. This broadened my understanding of how engineering decisions
+                fit into business systems and organisational execution.
+              </p>
+            </div>
+            <div class="timeline-image">
+              <img src="images/innovalues.png" alt="Innovalues corporate and manufacturing exposure" />
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-row">
+          <div class="timeline-left">
+            <div class="timeline-dot">S</div>
+            <div class="timeline-line"></div>
+          </div>
+
+          <div class="timeline-content-card">
+            <div class="timeline-copy">
+              <p class="project-tag">2021 — 2023</p>
+              <h3>Singapore Armed Forces</h3>
+              <p class="role">Lieutenant (Army Tech Officer)</p>
+              <p>
+                Took on responsibilities across manpower planning, human resources, logistics, and
+                operational support. This role developed my leadership discipline, service mindset,
+                and ability to improve people-facing systems under pressure.
+              </p>
+            </div>
+            <div class="timeline-image">
+              <img src="images/saf.png" alt="SAF leadership, HR and logistics work" />
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-row">
+          <div class="timeline-left">
+            <div class="timeline-dot">T</div>
+          </div>
+
+          <div class="timeline-content-card">
+            <div class="timeline-copy">
+              <p class="project-tag">2020 — 2021</p>
+              <h3>Temasek Laboratories @ NUS</h3>
+              <p class="role">Research Assistant & Engineer</p>
+              <p>
+                Supported pressure gain combustion research through experimental interpretation,
+                literature review, and technical engineering work. This experience strengthened my
+                exposure to structured research, engineering analysis, and technical documentation.
+              </p>
+            </div>
+            <div class="timeline-image">
+              <img src="images/temasek-labs.png" alt="Temasek Laboratories research work" />
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="credentials" class="section section-panel reveal">
+      <div class="section-heading">
         <p class="eyebrow">Credentials</p>
         <h2>Academic and professional highlights</h2>
       </div>
 
       <div class="credentials-grid">
-        <article class="credential-card reveal">
+        <article class="credential-card">
           <h3>Scholarship</h3>
           <p>Renaissance Engineering Programme Scholar</p>
         </article>
 
-        <article class="credential-card reveal">
+        <article class="credential-card">
           <h3>Current Education</h3>
           <p>NTU Renaissance Engineering Programme</p>
           <p>3rd Year / Junior · Expected Graduation: Dec 2027</p>
         </article>
 
-        <article class="credential-card reveal">
+        <article class="credential-card">
           <h3>Exchange</h3>
           <p>University of California, Berkeley</p>
           <p>Current GLOBE Exchange Programme</p>
         </article>
 
-        <article class="credential-card reveal">
+        <article class="credential-card">
           <h3>Academic Pathway</h3>
           <p>Dual Degree & Double Diploma Background</p>
         </article>
 
-        <article class="credential-card reveal">
+        <article class="credential-card">
           <h3>Certifications</h3>
           <p>Lean Six Sigma Black Belt</p>
           <p>Certified Scrum Master</p>
         </article>
 
-        <article class="credential-card reveal">
+        <article class="credential-card">
           <h3>Academic Achievement</h3>
           <p>Temasek Polytechnic Diploma in Aerospace Engineering with Merit</p>
           <p>cGPA 3.98 / 4.00</p>
@@ -149,82 +258,14 @@
       </div>
     </section>
 
-    <section id="experience" class="section section-dark">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Experience</p>
-        <h2>Selected roles and exposure</h2>
-      </div>
-
-      <div class="timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-meta">
-            <span>May 2024 – Aug 2024</span>
-          </div>
-          <div class="timeline-content">
-            <h3>Micron Technology</h3>
-            <p class="role">Process and Equipment Engineer Intern</p>
-            <p>
-              Worked on process optimisation and dry etch yield improvement, contributing to cost
-              reduction, improved recipe integration, and stronger process control in a semiconductor
-              manufacturing environment.
-            </p>
-          </div>
-        </article>
-
-        <article class="timeline-item reveal">
-          <div class="timeline-meta">
-            <span>Dec 2023 – Jan 2024</span>
-          </div>
-          <div class="timeline-content">
-            <h3>Innovalues Holdings</h3>
-            <p class="role">Corporate Management Intern</p>
-            <p>
-              Gained cross-functional exposure across manufacturing, engineering, QA, QC, finance,
-              procurement, strategy, sales, marketing, HR, and IT, building a stronger understanding
-              of business operations and Industry 4.0-aligned manufacturing systems.
-            </p>
-          </div>
-        </article>
-
-        <article class="timeline-item reveal">
-          <div class="timeline-meta">
-            <span>May 2021 – May 2023</span>
-          </div>
-          <div class="timeline-content">
-            <h3>Singapore Armed Forces</h3>
-            <p class="role">Lieutenant (Army Tech Officer)</p>
-            <p>
-              Took on manpower, HR, logistics, and operations-related responsibilities while
-              supporting leadership decisions, streamlining administrative systems, and improving
-              service quality for large-scale in-processing activities.
-            </p>
-          </div>
-        </article>
-
-        <article class="timeline-item reveal">
-          <div class="timeline-meta">
-            <span>Oct 2020 – Apr 2021</span>
-          </div>
-          <div class="timeline-content">
-            <h3>Temasek Laboratories @ NUS</h3>
-            <p class="role">Research Assistant & Engineer</p>
-            <p>
-              Supported pressure gain combustion research through data interpretation, literature
-              review, and technical engineering work involving SolidWorks, MATLAB, and documentation.
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-light">
-      <div class="section-heading reveal">
+    <section id="skills" class="section section-panel reveal">
+      <div class="section-heading">
         <p class="eyebrow">Skills</p>
         <h2>Technical, operational, and leadership capabilities</h2>
       </div>
 
       <div class="skills-grid">
-        <article class="skill-card reveal">
+        <article class="skill-card">
           <h3>Engineering & Analysis</h3>
           <ul>
             <li>Process Optimisation</li>
@@ -236,7 +277,7 @@
           </ul>
         </article>
 
-        <article class="skill-card reveal">
+        <article class="skill-card">
           <h3>Design & Software</h3>
           <ul>
             <li>SolidWorks</li>
@@ -248,7 +289,7 @@
           </ul>
         </article>
 
-        <article class="skill-card reveal">
+        <article class="skill-card">
           <h3>Operations & Business</h3>
           <ul>
             <li>Manufacturing Systems</li>
@@ -260,7 +301,7 @@
           </ul>
         </article>
 
-        <article class="skill-card reveal">
+        <article class="skill-card">
           <h3>People & Leadership</h3>
           <ul>
             <li>Human Resources</li>
@@ -274,53 +315,54 @@
       </div>
     </section>
 
-    <section id="hobbies" class="section">
-      <div class="section-heading reveal">
+    <section id="hobbies" class="section reveal">
+      <div class="section-heading">
         <p class="eyebrow">Interests</p>
-        <h2>What keeps me curious beyond the classroom</h2>
+        <h2>What keeps me grounded beyond engineering</h2>
       </div>
 
       <div class="hobbies-grid">
-        <article class="hobby-card reveal">
+        <article class="hobby-card">
           <img src="images/triathlon.jpg" alt="Owen's endurance sports interest" />
           <h3>Endurance & Discipline</h3>
           <p>
-            I enjoy pursuits that build consistency and resilience, including triathlon and
-            physically demanding training.
+            I am drawn to pursuits that build resilience, consistency, and long-term discipline,
+            including endurance sport and physically demanding training.
           </p>
         </article>
 
-        <article class="hobby-card reveal">
+        <article class="hobby-card">
           <img src="images/leadership.jpg" alt="Leadership and mentoring activities" />
-          <h3>Leadership & Mentoring</h3>
+          <h3>Leadership & Team Development</h3>
           <p>
-            I am drawn to environments where I can support teams, organise people, and help systems
-            run better.
+            I enjoy working with teams, coordinating people, and helping systems run more clearly
+            and effectively.
           </p>
         </article>
 
-        <article class="hobby-card reveal">
-          <img src="images/design.jpg" alt="Mechanical design and engineering exploration" />
-          <h3>Design Exploration</h3>
+        <article class="hobby-card">
+          <img src="images/community-service.jpg" alt="Community service and Meet-the-People Session involvement" />
+          <h3>Community Service</h3>
           <p>
-            I enjoy exploring engineering ideas, visualising mechanisms, and learning how technical
-            design decisions shape real-world outcomes.
+            I value opportunities to serve the community through ground engagement and people-facing
+            work, including initiatives such as Meet-the-People Sessions that strengthen empathy,
+            responsibility, and service to others.
           </p>
         </article>
       </div>
     </section>
 
-    <section id="contact" class="section section-light">
-      <div class="section-heading reveal">
+    <section id="contact" class="section section-panel reveal">
+      <div class="section-heading">
         <p class="eyebrow">Contact</p>
         <h2>Let’s connect</h2>
       </div>
 
       <div class="contact-grid">
-        <div class="contact-info reveal">
+        <div class="contact-info">
           <p>
-            I am always open to opportunities in engineering, manufacturing, operations, and
-            cross-disciplinary project work.
+            I am open to engineering, operations, manufacturing, and cross-disciplinary opportunities
+            where I can contribute through technical capability, structured thinking, and leadership potential.
           </p>
 
           <ul class="contact-list">
@@ -330,7 +372,7 @@
           </ul>
         </div>
 
-        <form class="contact-form reveal" id="contactForm">
+        <form class="contact-form" id="contactForm">
           <label for="name">Name</label>
           <input type="text" id="name" name="name" placeholder="Your name" required />
 
@@ -348,7 +390,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 Owen Chieng. Built for personal portfolio and career showcase.</p>
+    <p>© 2026 Owen Chieng. Built as a mechanical engineering career portfolio.</p>
   </footer>
 
   <script src="script.js"></script>
