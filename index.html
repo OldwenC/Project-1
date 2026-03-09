@@ -1,65 +1,134 @@
 <!DOCTYPE html>
+<!-- Tells the browser this file uses HTML5 -->
+
 <html lang="en">
+<!-- Starts the HTML document and sets the language to English -->
+
 <head>
+  <!-- The head section stores metadata and links to external resources -->
+
   <meta charset="UTF-8" />
+  <!-- Sets the character encoding so text displays properly -->
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Makes the website scale properly on phones, tablets, and desktops -->
+
   <meta
     name="description"
     content="Owen Chieng's mechanical engineering portfolio featuring experience in manufacturing, research, logistics, human resources, and technical leadership."
   />
+  <!-- Gives search engines and browsers a short description of the website -->
+
   <title>Owen Chieng | Mechanical Engineering Portfolio</title>
+  <!-- Sets the title shown on the browser tab -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <!-- Helps the browser connect earlier to Google Fonts for faster loading -->
+
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Helps load font files from Google more efficiently -->
+
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
+  <!-- Imports the Inter font from Google Fonts -->
+
   <link rel="stylesheet" href="style.css" />
+  <!-- Links this HTML page to your external CSS file -->
 </head>
+
 <body>
+  <!-- The body section contains everything visible on the webpage -->
+
   <canvas id="bg-canvas"></canvas>
+  <!-- A canvas element, likely used by JavaScript to draw animated background effects -->
+
   <div class="bg-gradient"></div>
+  <!-- A decorative background gradient layer -->
 
   <header class="site-header">
+    <!-- Header section at the top of the website -->
+
     <nav class="navbar">
+      <!-- Navigation bar containing logo, links, and buttons -->
+
       <a href="index.html" class="logo">OWEN CHIENG</a>
+      <!-- Logo text that links back to the homepage -->
 
       <ul class="nav-links">
+        <!-- Unordered list used for the navigation menu -->
+
         <li><a href="#about">About</a></li>
+        <!-- Link that jumps to the About section -->
+
         <li><a href="#experience">Experience</a></li>
+        <!-- Link that jumps to the Experience section -->
+
         <li><a href="#credentials">Credentials</a></li>
+        <!-- Link that jumps to the Credentials section -->
+
         <li><a href="#skills">Skills</a></li>
+        <!-- Link that jumps to the Skills section -->
+
         <li><a href="#hobbies">Interests</a></li>
+        <!-- Link that jumps to the Interests section -->
+
         <li><a href="#contact">Contact</a></li>
+        <!-- Link that jumps to the Contact section -->
+
         <li><a href="projects.html">Projects</a></li>
+        <!-- Link that opens the separate projects page -->
       </ul>
 
       <div class="nav-actions">
+        <!-- Container for the navigation button and theme toggle -->
+
         <a class="nav-button" href="projects.html">View Work</a>
+        <!-- A styled button linking to the projects page -->
+
         <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <!-- Button used to switch between light and dark theme -->
+
           <span class="theme-icon">☀</span>
+          <!-- The icon shown inside the theme toggle button -->
         </button>
       </div>
     </nav>
   </header>
 
   <main>
+    <!-- Main content area of the webpage -->
+
     <section class="hero section">
+      <!-- Hero section: the first main section users see -->
+
       <div class="hero-text reveal">
+        <!-- Text content inside the hero section -->
+        <!-- 'reveal' is likely used for scroll animation -->
+
         <p class="eyebrow">Mechanical Engineering Portfolio</p>
+        <!-- Small label above the main heading -->
+
         <h1>Owen Chieng</h1>
+        <!-- Main heading of the website -->
+
         <h2>
           Mechanical Engineering Scholar, and Cross-Disciplinary Problem Solver
         </h2>
+        <!-- Secondary heading describing your profile -->
+
         <p class="hero-description">
           I am a 3rd year mechanical engineering student from NTU’s Renaissance Engineering Programme,
           currently on exchange at UC Berkeley. My experience spans semiconductor manufacturing,
           research, human resources, logistics, and technical leadership, with a strong interest in
           design, process improvement, and engineering systems.
         </p>
+        <!-- Introductory paragraph describing who you are -->
 
         <div class="hero-badges">
+          <!-- Small highlight tags showing key points about you -->
+
           <span>Scholar</span>
           <span>Dual Degree</span>
           <span>Double Diploma</span>
@@ -67,30 +136,51 @@
         </div>
 
         <div class="hero-actions">
+          <!-- Buttons in the hero section -->
+
           <a href="projects.html" class="primary-button">Explore Projects</a>
+          <!-- Main call-to-action button -->
+
           <a href="resume.pdf" class="secondary-button" target="_blank">Download Resume</a>
+          <!-- Opens your resume PDF in a new tab -->
         </div>
       </div>
 
       <div class="hero-image reveal">
+        <!-- Container for your main profile image -->
+
         <img src="images/profile.jpg" alt="Portrait of Owen Chieng" />
+        <!-- Displays your profile image -->
+        <!-- alt text helps accessibility and explains the image if it fails to load -->
       </div>
     </section>
 
     <section id="about" class="section section-panel reveal">
+      <!-- About section with an ID so navbar links can jump here -->
+
       <div class="section-heading">
+        <!-- Heading area for this section -->
+
         <p class="eyebrow">About</p>
+        <!-- Small section label -->
+
         <h2>Engineering with technical depth, operational perspective, and leadership ambition</h2>
+        <!-- Main heading of the About section -->
       </div>
 
       <div class="about-grid">
+        <!-- Grid layout for About section cards -->
+
         <div class="about-card">
+          <!-- First card with personal background information -->
+
           <p>
             My background has been shaped by both technical and people-facing environments. I have
             worked in semiconductor manufacturing, research, business operations, human resources,
             and logistics, which has taught me how engineering decisions connect with systems,
             execution, and organisational outcomes.
           </p>
+
           <p>
             I am especially interested in work that sits at the intersection of engineering,
             optimisation, and leadership. I enjoy understanding how complex systems operate, where
@@ -99,8 +189,14 @@
         </div>
 
         <div class="about-card">
+          <!-- Second card showing your current focus areas -->
+
           <h3>Current Focus</h3>
+          <!-- Small heading inside the card -->
+
           <ul>
+            <!-- Unordered list of focus areas -->
+
             <li>Mechanical engineering design and systems thinking</li>
             <li>Manufacturing and process optimisation</li>
             <li>CAD, prototyping, and technical communication</li>
@@ -112,7 +208,11 @@
     </section>
 
     <section id="experience" class="section reveal">
+      <!-- Experience section -->
+
       <div class="section-heading">
+        <!-- Section heading -->
+
         <p class="eyebrow">Experience</p>
         <h2>Journey across engineering, operations, and leadership</h2>
         <p>
@@ -122,30 +222,54 @@
       </div>
 
       <div class="timeline-experience">
+        <!-- Container for all timeline entries -->
+
         <article class="timeline-row">
+          <!-- First experience entry -->
+
           <div class="timeline-left">
+            <!-- Left side of timeline with icon and line -->
+
             <div class="timeline-dot">M</div>
+            <!-- Timeline marker with letter M -->
+
             <div class="timeline-line"></div>
+            <!-- Vertical line continuing the timeline -->
           </div>
 
           <div class="timeline-content-card">
+            <!-- Main content card for this experience -->
+
             <div class="timeline-copy">
+              <!-- Text content of the experience -->
+
               <p class="project-tag">2024</p>
+              <!-- Year label -->
+
               <h3>Micron Technology</h3>
+              <!-- Company name -->
+
               <p class="role">Process & Equipment Engineering Intern</p>
+              <!-- Job title -->
+
               <p>
                 Worked on dry etch process optimisation, yield improvement, and engineering analysis
                 in semiconductor manufacturing. This experience sharpened my interest in high-performance
                 systems, process discipline, and measurable operational improvement.
               </p>
             </div>
+
             <div class="timeline-image">
+              <!-- Image related to this experience -->
+
               <img src="images/micron.png" alt="Micron semiconductor manufacturing internship" />
             </div>
           </div>
         </article>
 
         <article class="timeline-row">
+          <!-- Second experience entry -->
+
           <div class="timeline-left">
             <div class="timeline-dot">I</div>
             <div class="timeline-line"></div>
@@ -162,6 +286,7 @@
                 fit into business systems and organisational execution.
               </p>
             </div>
+
             <div class="timeline-image">
               <img src="images/innovalues.png" alt="Innovalues corporate and manufacturing exposure" />
             </div>
@@ -169,6 +294,8 @@
         </article>
 
         <article class="timeline-row">
+          <!-- Third experience entry -->
+
           <div class="timeline-left">
             <div class="timeline-dot">S</div>
             <div class="timeline-line"></div>
@@ -185,6 +312,7 @@
                 and ability to improve people-facing systems under pressure.
               </p>
             </div>
+
             <div class="timeline-image">
               <img src="images/saf.png" alt="SAF leadership, HR and logistics work" />
             </div>
@@ -192,6 +320,8 @@
         </article>
 
         <article class="timeline-row">
+          <!-- Fourth and last experience entry -->
+
           <div class="timeline-left">
             <div class="timeline-dot">T</div>
           </div>
@@ -207,6 +337,7 @@
                 exposure to structured research, engineering analysis, and technical documentation.
               </p>
             </div>
+
             <div class="timeline-image">
               <img src="images/temasek-labs.png" alt="Temasek Laboratories research work" />
             </div>
@@ -216,12 +347,16 @@
     </section>
 
     <section id="credentials" class="section section-panel reveal">
+      <!-- Credentials section -->
+
       <div class="section-heading">
         <p class="eyebrow">Credentials</p>
         <h2>Academic and professional highlights</h2>
       </div>
 
       <div class="credentials-grid">
+        <!-- Grid of credential cards -->
+
         <article class="credential-card">
           <h3>Scholarship</h3>
           <p>Renaissance Engineering Programme Scholar</p>
@@ -259,12 +394,16 @@
     </section>
 
     <section id="skills" class="section section-panel reveal">
+      <!-- Skills section -->
+
       <div class="section-heading">
         <p class="eyebrow">Skills</p>
         <h2>Technical, operational, and leadership capabilities</h2>
       </div>
 
       <div class="skills-grid">
+        <!-- Grid for skill categories -->
+
         <article class="skill-card">
           <h3>Engineering & Analysis</h3>
           <ul>
@@ -316,12 +455,16 @@
     </section>
 
     <section id="hobbies" class="section reveal">
+      <!-- Interests / hobbies section -->
+
       <div class="section-heading">
         <p class="eyebrow">Interests</p>
         <h2>What keeps me grounded beyond engineering</h2>
       </div>
 
       <div class="hobbies-grid">
+        <!-- Grid containing interest cards -->
+
         <article class="hobby-card">
           <img src="images/triathlon.jpg" alt="Owen's endurance sports interest" />
           <h3>Endurance & Discipline</h3>
@@ -353,46 +496,79 @@
     </section>
 
     <section id="contact" class="section section-panel reveal">
+      <!-- Contact section -->
+
       <div class="section-heading">
         <p class="eyebrow">Contact</p>
         <h2>Let’s connect</h2>
       </div>
 
       <div class="contact-grid">
+        <!-- Two-column layout for contact info and contact form -->
+
         <div class="contact-info">
+          <!-- Left side: contact details -->
+
           <p>
             I am open to engineering, operations, manufacturing, and cross-disciplinary opportunities
             where I can contribute through technical capability, structured thinking, and leadership potential.
           </p>
 
           <ul class="contact-list">
+            <!-- Contact details list -->
+
             <li><strong>Email:</strong> <a href="mailto:R230028@e.ntu.edu.sg">R230028@e.ntu.edu.sg</a></li>
+            <!-- Email link opens the user's mail app -->
+
             <li><strong>Phone:</strong> <a href="tel:+6581835957">+65 81835957</a></li>
+            <!-- Phone link allows calling on supported devices -->
+
             <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/owenchieng/" target="_blank">linkedin.com/in/owenchieng</a></li>
+            <!-- LinkedIn profile link opens in a new tab -->
           </ul>
         </div>
 
         <form class="contact-form" id="contactForm">
+          <!-- Contact form users can fill in -->
+
           <label for="name">Name</label>
+          <!-- Label for the name input -->
+
           <input type="text" id="name" name="name" placeholder="Your name" required />
+          <!-- Text box for the user's name -->
+          <!-- required means it must be filled before form submission -->
 
           <label for="email">Email</label>
+          <!-- Label for the email input -->
+
           <input type="email" id="email" name="email" placeholder="Your email" required />
+          <!-- Email input box -->
+          <!-- type="email" checks for email format -->
 
           <label for="message">Message</label>
+          <!-- Label for the message box -->
+
           <textarea id="message" name="message" rows="5" placeholder="Your message"></textarea>
+          <!-- Larger text box for writing a message -->
 
           <button type="submit" class="primary-button">Send Message</button>
+          <!-- Submit button for the form -->
+
           <p id="formMessage" class="form-message"></p>
+          <!-- Empty paragraph where JavaScript can display form success/error messages -->
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
+    <!-- Footer section at the bottom of the website -->
+
     <p>© 2026 Owen Chieng. Built as a mechanical engineering career portfolio.</p>
+    <!-- Footer text -->
   </footer>
 
   <script src="script.js"></script>
+  <!-- Links your external JavaScript file for interactivity -->
 </body>
 </html>

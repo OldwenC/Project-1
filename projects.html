@@ -1,93 +1,195 @@
 <!DOCTYPE html>
+<!-- Tells the browser this file is written in HTML5 -->
+
 <html lang="en">
+<!-- Starts the HTML document and sets the language to English -->
+
 <head>
+  <!-- The head section contains metadata, page title, fonts, and linked files -->
+
   <meta charset="UTF-8" />
+  <!-- Sets character encoding so text displays properly -->
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Makes the page responsive on mobile, tablet, and desktop -->
+
   <meta
     name="description"
     content="Projects and engineering experience by Owen Chieng, covering manufacturing, research, CAD, logistics, and systems improvement."
   />
+  <!-- Short page description for browsers and search engines -->
+
   <title>Projects | Owen Chieng</title>
+  <!-- Title shown on the browser tab -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <!-- Helps the browser connect early to Google Fonts -->
+
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Helps the browser load font files from Google more efficiently -->
+
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
+  <!-- Imports the Inter font family from Google Fonts -->
+
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <!-- Loads the model-viewer library so you can display interactive 3D models in the browser -->
+
   <link rel="stylesheet" href="style.css" />
+  <!-- Links this HTML page to your CSS stylesheet -->
 </head>
+
 <body>
+  <!-- The body contains all visible website content -->
+
   <canvas id="bg-canvas"></canvas>
+  <!-- Canvas element for animated background effects controlled by JavaScript -->
+
   <div class="bg-gradient"></div>
+  <!-- Decorative gradient background layer -->
 
   <header class="site-header">
+    <!-- Top header section of the page -->
+
     <nav class="navbar">
+      <!-- Navigation bar containing logo, menu links, and action buttons -->
+
       <a href="index.html" class="logo">OWEN CHIENG</a>
+      <!-- Website logo/name that links back to the home page -->
 
       <ul class="nav-links">
+        <!-- Navigation links list -->
+
         <li><a href="index.html">Home</a></li>
+        <!-- Link back to the homepage -->
+
         <li><a href="#featured-projects">Projects</a></li>
+        <!-- Link that jumps to the Featured Projects section -->
+
         <li><a href="#case-studies">Case Studies</a></li>
+        <!-- Link that jumps to the Case Studies section -->
+
         <li><a href="#cad-gallery">Gallery</a></li>
+        <!-- Link that jumps to the CAD Gallery section -->
       </ul>
 
       <div class="nav-actions">
+        <!-- Container for resume button and theme toggle -->
+
         <a class="nav-button" href="resume.pdf" target="_blank">Resume</a>
+        <!-- Styled button that opens the resume PDF in a new tab -->
+
         <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <!-- Button used to switch between dark mode and light mode -->
+
           <span class="theme-icon">☀</span>
+          <!-- Icon displayed inside the theme toggle button -->
         </button>
       </div>
     </nav>
   </header>
 
   <main>
+    <!-- Main content area of the page -->
+
     <section class="hero section project-hero">
+      <!-- Hero section at the top of the projects page -->
+
       <div class="hero-text reveal">
+        <!-- Text content for the hero section -->
+        <!-- 'reveal' likely triggers animation when scrolling -->
+
         <p class="eyebrow">Projects & Portfolio</p>
+        <!-- Small label above the main heading -->
+
         <h1>Engineering work shaped by analysis, systems thinking, and execution</h1>
+        <!-- Main page heading -->
+
         <p class="hero-description">
           Selected work and experience across semiconductor manufacturing, research, logistics,
           operations, and design. This page highlights how I approach engineering problems with
           both technical depth and broader systems awareness.
         </p>
+        <!-- Introductory paragraph for the projects page -->
 
         <div class="filter-buttons">
+          <!-- Buttons used to filter projects by category -->
+
           <button class="filter-btn active" data-filter="all">All</button>
+          <!-- Shows all project categories -->
+
           <button class="filter-btn" data-filter="manufacturing">Manufacturing</button>
+          <!-- Filters projects tagged as manufacturing -->
+
           <button class="filter-btn" data-filter="research">Research</button>
+          <!-- Filters projects tagged as research -->
+
           <button class="filter-btn" data-filter="operations">Operations</button>
+          <!-- Filters projects tagged as operations -->
+
           <button class="filter-btn" data-filter="cad">CAD / Design</button>
+          <!-- Filters projects tagged as CAD or design -->
         </div>
       </div>
 
       <div class="hero-image reveal">
+        <!-- Hero image shown beside the introduction -->
+
         <img src="images/project-hero.jpg" alt="Engineering portfolio showcase" />
+        <!-- Displays the hero image -->
       </div>
     </section>
 
     <section id="featured-projects" class="section section-panel reveal">
+      <!-- Featured projects section -->
+
       <div class="section-heading">
+        <!-- Heading area for this section -->
+
         <p class="eyebrow">Featured Work</p>
+        <!-- Small section label -->
+
         <h2>Selected highlights</h2>
+        <!-- Main section heading -->
       </div>
 
       <div class="project-grid">
+        <!-- Grid layout containing all featured project cards -->
+
         <article class="project-card" data-category="manufacturing">
+          <!-- Project card tagged as manufacturing -->
+
           <img src="images/micron.png" alt="Micron process engineering work" />
+          <!-- Project image -->
+
           <div class="project-card-content">
+            <!-- Text content inside the project card -->
+
             <p class="project-tag">Manufacturing</p>
+            <!-- Category tag -->
+
             <h3>Micron Technology</h3>
+            <!-- Project title -->
+
             <p>
               Process and equipment engineering work focused on dry etch yield improvement,
               process optimisation, and semiconductor manufacturing performance.
             </p>
+            <!-- Short project description -->
+
             <a href="#micron-case" class="text-link">Read More</a>
+            <!-- Link that jumps to the detailed Micron case study -->
           </div>
         </article>
 
         <article class="project-card" data-category="manufacturing">
+          <!-- Project card tagged as manufacturing -->
+
           <img src="images/innovalues.png" alt="Corporate and manufacturing systems exposure" />
+          <!-- Project image -->
+
           <div class="project-card-content">
             <p class="project-tag">Manufacturing / Business</p>
             <h3>Innovalues Holdings</h3>
@@ -96,10 +198,13 @@
               procurement, and business operations in a manufacturing group.
             </p>
             <a href="#innovalues-case" class="text-link">Read More</a>
+            <!-- Link to the Innovalues case study -->
           </div>
         </article>
 
         <article class="project-card" data-category="operations">
+          <!-- Project card tagged as operations -->
+
           <img src="images/saf.png" alt="Operations and logistics leadership in SAF" />
           <div class="project-card-content">
             <p class="project-tag">Operations</p>
@@ -109,10 +214,13 @@
               process improvement in a high-responsibility setting.
             </p>
             <a href="#saf-case" class="text-link">Read More</a>
+            <!-- Link to the SAF case study -->
           </div>
         </article>
 
         <article class="project-card" data-category="research">
+          <!-- Project card tagged as research -->
+
           <img src="images/temasek-labs.png" alt="Temasek Laboratories combustion research" />
           <div class="project-card-content">
             <p class="project-tag">Research</p>
@@ -122,35 +230,48 @@
               literature review, and engineering documentation.
             </p>
             <a href="#temasek-case" class="text-link">Read More</a>
+            <!-- Link to the Temasek case study -->
           </div>
         </article>
 
         <article class="project-card" data-category="cad">
+          <!-- Project card tagged as CAD -->
+
           <img src="images/cad-project.jpg" alt="Mechanical CAD and design showcase" />
           <div class="project-card-content">
             <p class="project-tag">CAD / Design</p>
             <h3>Mechanical Design Showcase</h3>
             <p>
-              A dedicated space for CAD models, technical visuals, rendered assemblies, and
-              future interactive 3D model embeds.
+              A dedicated space for CAD models, rendered assemblies, and browser-based interactive
+              3D viewing.
             </p>
             <a href="#cad-gallery" class="text-link">View Gallery</a>
+            <!-- Link to the CAD gallery section -->
           </div>
         </article>
       </div>
     </section>
 
     <section id="case-studies" class="section reveal">
+      <!-- Detailed case studies section -->
+
       <div class="section-heading">
         <p class="eyebrow">Case Studies</p>
         <h2>Detailed project write-ups</h2>
       </div>
 
       <article id="micron-case" class="case-study">
+        <!-- Micron detailed case study -->
+
         <div class="case-study-image">
+          <!-- Left or right image block -->
+
           <img src="images/micron.png" alt="Micron case study visual" />
         </div>
+
         <div class="case-study-text">
+          <!-- Text description for the case study -->
+
           <p class="project-tag">Manufacturing</p>
           <h3>Micron Technology — Process & Equipment Engineering</h3>
           <p>
@@ -164,6 +285,7 @@
             This experience deepened my interest in process discipline and measurable operational improvement.
           </p>
           <ul>
+            <!-- Key points list -->
             <li>Process optimisation for cost-conscious performance improvement</li>
             <li>Dry etch yield improvement and corrective action support</li>
             <li>XSEM analysis and engineering reporting</li>
@@ -173,9 +295,13 @@
       </article>
 
       <article id="innovalues-case" class="case-study reverse">
+        <!-- Innovalues case study -->
+        <!-- 'reverse' likely swaps image and text positions -->
+
         <div class="case-study-image">
           <img src="images/innovalues.png" alt="Innovalues manufacturing and business case study visual" />
         </div>
+
         <div class="case-study-text">
           <p class="project-tag">Manufacturing / Business</p>
           <h3>Innovalues Holdings — Corporate Management & Manufacturing Exposure</h3>
@@ -198,9 +324,12 @@
       </article>
 
       <article id="saf-case" class="case-study">
+        <!-- SAF case study -->
+
         <div class="case-study-image">
           <img src="images/saf.png" alt="SAF manpower and logistics case study visual" />
         </div>
+
         <div class="case-study-text">
           <p class="project-tag">Operations</p>
           <h3>Singapore Armed Forces — Manpower, HR, and Logistics Operations</h3>
@@ -223,9 +352,12 @@
       </article>
 
       <article id="temasek-case" class="case-study reverse">
+        <!-- Temasek Laboratories case study -->
+
         <div class="case-study-image">
           <img src="images/temasek-labs.png" alt="Temasek Laboratories case study visual" />
         </div>
+
         <div class="case-study-text">
           <p class="project-tag">Research</p>
           <h3>Temasek Laboratories @ NUS — Pressure Gain Combustion Research</h3>
@@ -250,15 +382,22 @@
     </section>
 
     <section id="cad-gallery" class="section section-panel reveal">
+      <!-- CAD gallery section -->
+
       <div class="section-heading">
         <p class="eyebrow">CAD Gallery</p>
-        <h2>Design visuals and future 3D model showcase</h2>
+        <h2>Design visuals and interactive 3D model showcase</h2>
       </div>
 
       <div class="gallery-grid">
+        <!-- Grid containing CAD images -->
+
         <figure class="gallery-item" data-category="cad">
+          <!-- Figure element groups image with caption -->
+
           <img src="images/cad-1.jpg" alt="CAD model render 1" />
           <figcaption>Assembly render</figcaption>
+          <!-- Caption under the image -->
         </figure>
 
         <figure class="gallery-item" data-category="cad">
@@ -278,33 +417,62 @@
       </div>
 
       <div class="model-placeholder">
-        <h3>Interactive 3D Model Space</h3>
+        <!-- Container for the interactive 3D model viewer -->
+
+        <h3>Interactive 3D Model</h3>
         <p>
-          This section can later host embedded 3D CAD viewers or exported model showcases for
-          visitors to inspect and navigate.
+          This model can be rotated, zoomed, and explored directly in the browser.
         </p>
+
+        <model-viewer
+          src="models/cad-model.glb"
+          alt="Interactive 3D CAD model"
+          auto-rotate
+          camera-controls
+          shadow-intensity="1"
+          exposure="1"
+          loading="eager"
+          class="cad-viewer">
+        </model-viewer>
+        <!-- Displays a 3D model in the browser -->
+        <!-- src points to the .glb model file -->
+        <!-- auto-rotate makes the model spin automatically -->
+        <!-- camera-controls lets users drag, rotate, and zoom -->
       </div>
     </section>
 
     <section class="section reveal">
+      <!-- Final call-to-action section -->
+
       <div class="cta-card">
+        <!-- Card encouraging users to continue exploring -->
+
         <h2>Interested in my engineering work?</h2>
         <p>
           You can view my resume, connect with me on LinkedIn, or return to the homepage for a full
           overview of my background.
         </p>
+
         <div class="hero-actions">
+          <!-- Action buttons -->
+
           <a href="resume.pdf" class="primary-button" target="_blank">View Resume</a>
+          <!-- Opens resume in a new tab -->
+
           <a href="index.html" class="secondary-button">Back to Home</a>
+          <!-- Returns user to homepage -->
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
+    <!-- Footer at the bottom of the page -->
+
     <p>© 2026 Owen Chieng. Designed as a mechanical engineering career portfolio.</p>
   </footer>
 
   <script src="script.js"></script>
+  <!-- Links your JavaScript file for background effects, theme toggle, filtering, and animations -->
 </body>
 </html>
